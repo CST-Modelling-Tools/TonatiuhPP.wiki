@@ -1,9 +1,9 @@
 **Wiki**
 
-*[Home](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/)
+* [Home](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/)
 
 **Getting started**
 
-*[The Graphical User Interface](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/The-Graphical-User-Interface)
-*[Navigation](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Navigation)
-*[A first example](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/A-first-example)
+* [The Graphical User Interface](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/The-Graphical-User-Interface)
+* [Navigation](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Navigation)
+* [A first example](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/A-first-example)
