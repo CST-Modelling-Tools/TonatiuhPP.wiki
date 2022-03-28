@@ -17,6 +17,11 @@
     * [Single axis global aiming](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Single-axis-global-aiming)
     * [Multifaceted/Multi-aiming heliostats](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Multifaceted/Multi-aiming-heliostats)
 * [Scripting capabilities](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Scripting-capabilities)
+    * [Automatic field creation](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Multifaceted/Automatic-field-creation)
+    * [Field interception efficiency map](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Multifaceted/Field-interception-efficiency-map)
+    * [Interception vs. tower height](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Multifaceted/Interception-vs.-tower-height)
+
+
 * [Field creation from external files](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Field-external-files)
 * [Accurate component representation](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Component-representation)
 * [Field creation from external files](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Field-external-files)
