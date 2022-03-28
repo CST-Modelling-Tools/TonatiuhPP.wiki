@@ -1,2 +1,3 @@
 For illustrating how to step-by-step set-up and run a ray-tracing simulation, a Cassegrain reflector simulation as shown in Figure 1 is discussed in this page. The Cassegrain reflector is a combination of a primary concave mirror and a secondary convex mirror, often used in optical telescopes and radio antennas, the main characteristic being that the optical path folds back onto itself, relative to the optical system's primary mirror entrance aperture. The reflector is composed of three components, a primary mirror, a secondary mirror and a receiver. 
 
+![ray_tracing_close](https://user-images.githubusercontent.com/37624824/160395282-0f6fc4e1-d751-4fdf-b6dc-bf54f0a9f265.png)
