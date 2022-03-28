@@ -25,8 +25,8 @@ Navigating the scene within the main graphics window of the program can be perfo
 ![rotate_orbit_anchor](https://user-images.githubusercontent.com/37624824/160400307-6b905a67-ee3b-4d7f-a8ed-45f781c3cb02.gif)
 
 **Zoom (around cursor):** Mouse Wheel
-![zoom_mouse_wheel](https://user-images.githubusercontent.com/37624824/160400460-312b666c-27b5-451a-9de4-fe49150b4ba7.gif)
 ![image](https://user-images.githubusercontent.com/37624824/160400399-bdb5f71f-13b9-4717-8e92-ec1c65fbee24.png)
+![zoom_mouse_wheel](https://user-images.githubusercontent.com/37624824/160400460-312b666c-27b5-451a-9de4-fe49150b4ba7.gif)
 
 **Recenter:** Mouse Wheel + Shift key
 ![image](https://user-images.githubusercontent.com/37624824/160400547-be07cc73-bf68-4c97-a37d-e90d1807e5a9.png)
