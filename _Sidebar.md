@@ -36,6 +36,7 @@
 * [Flux analysis](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Flux-analysis)
 * [Materials](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Materials)
 * [Computer Aided Design (CAD) files import](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Computer-Aided-Design-(CAD)-files-import)
+    * [Fractal volumetric receiver](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Fractal-volumetric-receiver)
 * [Atmospheric transmission](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Atmospheric-transmission)
 
 
