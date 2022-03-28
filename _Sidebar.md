@@ -10,12 +10,12 @@
 
 **Functionalities**
 * [Tracking systems](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Tracking-systems)
-    * [Accurate heliostat tracking mechanicms](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/accurate-tracking)
-    * [Local and global heliostat aiming](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/local-global-heliostat)
-    * [Local and global trough aiming](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/local-global-trough)
-    * [Multifaceted heliostats](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/multifaceted)
-    * [Single axis global aiming](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/single-axis-global)
-    * [Multifaceted/Multi-aiming heliostats](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/multifaceted-multiaiming)
+    * [Accurate heliostat tracking mechanicms](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Accurate-heliostat-tracking-mechanisms)
+    * [Local and global heliostat aiming](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Local-and-global-heliostat-aiming)
+    * [Local and global trough aiming](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Local-and-global-trough-aiming)
+    * [Multifaceted heliostats](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Multifaceted-heliostats)
+    * [Single axis global aiming](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Single-axis-global-aiming)
+    * [Multifaceted/Multi-aiming heliostats](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Multifaceted/Multi-aiming-heliostats)
 * [Scripting capabilities](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Scripting-capabilities)
 * [Field creation from external files](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Field-external-files)
 * [Accurate component representation](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Component-representation)
