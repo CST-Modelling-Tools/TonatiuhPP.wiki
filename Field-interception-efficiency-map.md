@@ -9,7 +9,9 @@ The script reports the result of each simulation at the bottom panel of the scri
 **Script **
 
 `var data = DataObject();`
+
 `var wMax = 50*2.25*2.25*1000; // mirrors*area*DNI`
+
 `for (var elevation = 10; elevation <= 90; elevation += 20)`
 `{`
 
@@ -18,16 +20,25 @@ The script reports the result of each simulation at the bottom panel of the scri
 `{`
 
 `var sp = NodeObject().getScene().getPart("world.sun.position");`
+
 `sp.setParameter("elevation", elevation);`
+
 `sp.setParameter("azimuth", azimuth);`
+
 `var w = tn.FindInterception("//Node/Script/Receiver/Plate/Shape", 1e6);`
+
 `var eta = w/wMax;`
 
 `if (line != "") line += " ";`
+
 `line += eta;`
+
 `}`
 
 `print(line);`
+
 `data.addRow(line);`
+
 `}`
+
 `data.write("table.csv");`
