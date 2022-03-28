@@ -7,6 +7,7 @@ The script reports the result of each simulation at the bottom panel of the scri
 ![interception_efficiency](https://user-images.githubusercontent.com/37624824/160415157-577b1be5-9848-44e5-a94f-2c094e0b2ef4.gif)
 
 **Script **
+
 var data = DataObject();
 var wMax = 50*2.25*2.25*1000; // mirrors*area*DNI
 for (var elevation = 10; elevation <= 90; elevation += 20)
