@@ -23,6 +23,7 @@
 * [Field creation from external files](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Field-reation-from-external-files)
     * [The DEWA plant design](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/The-DEWA-plant-design)
 * [Accurate component representation](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Accurate-component-representation)
+    * [Realistic heliostat implementation](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Realistic-heliostat-implementation)
 * [Design of complex surfaces through functions](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Design-of-complex-surfaces-through-functions])
 * [Procedural design of heliostat fields](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Procedural-design-of-heliostat-fields)
 * [Flux analysis](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Flux-analysis)
