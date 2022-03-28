@@ -30,4 +30,16 @@ Within the Scene tab at the top of the right vertical panel the user can develop
 
 ![image](https://user-images.githubusercontent.com/37624824/160397832-d8f99d3e-9fbb-4816-abca-db1b6e45ca59.png)
 
+On the top left corner of the screen, three significant buttons can be found, the Run simulation button, the Flux Analysis button and the Scripting button. Figure 9 shows the dialog-box that comes-up when pressing the run button. The ray-tracing characteristics as well as file exporting characteristics can be set-up here as shown below.
+
+![image](https://user-images.githubusercontent.com/37624824/160397989-fcbea3b7-de63-473d-87fb-30fef2135468.png)
+
+The Flux Analysis button will also bring-up a new window where the user can perform flux analysis on surfaces as shown in Figure 10.
+
+![image](https://user-images.githubusercontent.com/37624824/160398036-b138e5f9-662e-4485-9f45-40af088d655c.png)
+
+The Scripting button brings-up a window where the user can write a script to automatically design fields, perform simulations, alter and change parameters of the simulations interactively etc.
+
+![image](https://user-images.githubusercontent.com/37624824/160398068-a678683c-9372-4361-89d7-f7801386ccb4.png)
+
 
