@@ -8,3 +8,5 @@ Figure below shows a comparison between simulations of the same facility with To
 
 The above example is included in the examples folder of the Tonatiuh++ installation directory. A how to video in shown below on how to recreate the LFR. 
 
+![LFR_facillity](https://user-images.githubusercontent.com/37624824/160431255-caaaae78-7cc8-4791-8014-72397fc294e8.gif)
+
