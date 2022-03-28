@@ -24,4 +24,13 @@ For the materialRT parameter set it as specular from the drop-down menu and set 
 
 The primary mirror is set-up. For creating the secondary mirror, insert another Node and on the Node insert a new Shape as shown below. Now we need the secondary mirror to be translated by 6.68m above the primary mirror, thus set the translation to:  translation 0 0 6.68 as shown below. 
 
+![secondary_mirror (1)](https://user-images.githubusercontent.com/37624824/160396738-5f306587-b917-4d9f-b234-331206313acd.png)
+
+For the shape properties of the mirror, set a Hyperbolic shape with a Circular profile as shown below. Set also Specular for the material and set the reflectivity to 0.9 with Gaussian distribution and 0 slope as shown in Figure 8.
+
+![secondary_mirror_2](https://user-images.githubusercontent.com/37624824/160396780-61c9a081-0622-47c3-b076-ed92b3e23660.png)
+
+Finally, for the receiver, insert another Node and attach a new Shape on it. Translate the receiver 1m below the primary mirror by setting the translation to 0 0 -1 as shown below.
+
+![image](https://user-images.githubusercontent.com/37624824/160396816-45981468-899e-418e-adfb-02418d450b34.png)
 
