@@ -2,6 +2,7 @@ This tutorial regards to the automatic calculation of the interception efficienc
 ![scan_height](https://user-images.githubusercontent.com/37624824/160415879-f15fbf45-309b-465e-8187-a25c33d36e09.gif)
 
 ****Script****
+
 `var file = DataObject();`
 
 `file.read("heliostats.csv");`
@@ -270,114 +271,189 @@ This tutorial regards to the automatic calculation of the interception efficienc
 `makeTowerMaterial(s);`
 
 `n = nT.createNode("Top");`
+
 `n.setParameter("translation", "0 " + (-ySize/2) + " " + (zSize - wall/2));`
+
 `n.setParameter("scale", "" + xSize + " " + ySize + " " + wall);`
+
 `s = n.createShape();`
+
 `s.insertSurface("Cube");`
+
 `makeTowerMaterial(s);`
 
 `n = nT.createNode("Floor");`
+
 `n.setParameter("translation", "0 " + (-ySize/2) + " " + (zSize - zWindow - wall/2));`
+
 `n.setParameter("scale", "" + xSize + " " + ySize + " " + wall);`
+
 `s = n.createShape();`
+
 `s.insertSurface("Cube");`
+
 `makeTowerMaterial(s);`
 
 `n = nT.createNode("East");`
+
 `n.setParameter("translation", "" + (xSize/2 - wall/2) + " " + (-ySize/2) + " " + zSize/2);`
+
 `n.setParameter("scale", "" + wall + " " + ySize + " " + zSize);`
+
 `s = n.createShape();`
+
 `s.insertSurface("Cube");`
+
 `makeTowerMaterial(s);`
 
 `n = nT.createNode("West");`
 `n.setParameter("translation", "" - (xSize/2 - wall/2) + " " + (-ySize/2) + " " + zSize/2);`
+
 `n.setParameter("scale", "" + wall + " " + ySize + " " + zSize);`
+
 `s = n.createShape();`
+
 `s.insertSurface("Cube");`
+
 `makeTowerMaterial(s);`
+
 `}`
 
 `function findFocalDistance(pA, pB)`
+
 `{`
 `vA = pA.split(' ');`
+
 `vB = pB.split(' ');`
+
 `dx = vA[0] - vB[0];`
+
 `dy = vA[1] - vB[1];`
+
 `dz = vA[2] - vB[2];`
 `d = Math.sqrt(dx*dx + dy*dy + dz*dz);`
+
 `return 5*Math.round(d/5);`
+
 `}`
 
 `function makeField()`
+
 `{`
+
 `tn.Clear();`
+
 `var nodeRoot = NodeObject();`
+
 `nodeRoot.setName("Script");`
 
 `var nodeHeliostats = nodeRoot.createNode("Heliostats");`
+
 `nodeHeliostats.setParameter("translation", "0 0 -1.5");`
 
 `var nMax = file.rows();`
+
 `for (var n = 0; n < nMax; n++) {`
+
 `name = file.array(n)[0];`
+
 `position = file.array(n)[1];`
+
 `//focus = file.array(n)[2];`
+
 `focus = findFocalDistance(position, vRec);`
 `makeHeliostat(nodeHeliostats, name, position, vRec, focus);`
+
 `}`
 
 `var nT = nodeRoot.createNode("Tower");`
+
 `nT.setParameter("translation", "0 0 0");`
+
 `nT.setParameter("rotation", "0 0 1 5");`
+
 `makeTower2(nT, 6, 6, zReceiver + 5, 10);`
 
 `var nR = nodeRoot.createNode("Receiver");`
+
 `nR.setParameter("translation", vRec);`
+
 `nR.setParameter("rotation", "-1 0 0 110");`
+
 `var n = nR.createNode("Plate");`
+
 `n.setParameter("rotation", "0 0 1 180");`
+
 `s = n.createShape();`
+
 `s.setName("Shape")`
+
 `q = s.insertSurface("Planar");`
+
 `p = s.insertProfile("Box");`
 `p.setParameter("uSize", 5);`
+
 `p.setParameter("vSize", 5);`
+
 `var mG = s.getPart("material");`
+
 `mG.setParameter("ambientColor", "0.3 0.3 0.3");`
+
 `mG.setParameter("diffuseColor", "0.1 0.1 0.1");`
+
 `mG.setParameter("specularColor", "0. 0. 0.");`
+
 `mG.setParameter("shininess", "0.1");`
 
 `tn.InsertScene(nodeRoot);`
 
 `var scene = NodeObject().getScene();`
+
 `var sp = scene.getPart("world.sun.position");`
+
 `sp.setParameter("azimuth", 180.);`
+
 `sp.setParameter("elevation", 90. - 11.27182);`
 
 `var sa = scene.getPart("world.sun.aperture");`
+
 `sa.setParameter("disabledNodes", "");`
 
 `var cm = scene.getPart("world.camera");`
+
 `cm.setParameter("position", "-105.303 -119.109 117.728");`
+
 `cm.setParameter("rotation", "33.9011 -31.417");`
 
 `var tg = scene.getPart("world.terrain.grid");`
+
 `tg.setParameter("steps", "5 5 5");`
+
 `tg.setParameter("min", "-50 -25 0");`
+
 `tg.setParameter("max", "50 100 0");`
+
 `}`
 
 
 `var wMax = 2.25*2.25*155*1000;`
+
 `print("height [m], efficiency");`
+
 `for (var h = 10; h <= 45; h += 1)`
+
 `{`
+
 `var zReceiver = h;`
+
 `var vRec = "0.0467 -2.0216 " + zReceiver;`
+
 `makeField();`
+
 `var w = tn.FindInterception("//Node/Script/Receiver/Plate/Shape", 100000);`
+
 `w /= wMax;`
+
 `print("" + h + ", " + w);`
+
 `}`
