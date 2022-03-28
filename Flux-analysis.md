@@ -1,0 +1,5 @@
+Similar to Tonatiuh, Tonatiuh++ has also a build in flux analysis tool as shown in the Figure below.   
+
+![image](https://user-images.githubusercontent.com/37624824/160432971-5e5f89dc-ce36-4869-aae0-294eefdafa2b.png)
+
+Currently, Tonatiuh++ can interactively show flux distribution plots on flat, cylindrical surfaces spheres, parabolas, etc. For more complex surfaces, the photon map hitting on the surface can be exported and post processed accordingly. The flux analysis tool can be reached by pressing the button located at the top left corner of the main graphics window. This will bring-up the Flux Analysis window in which the user can select the surface to analyze, the number of rays required for the simulation etc. The handling of the flux analysis tool is similar to the one from Tonatiuh. Pressing Run will start the simulation and at the end display the results on the screen.
