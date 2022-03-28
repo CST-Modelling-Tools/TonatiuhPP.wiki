@@ -1,0 +1,3 @@
+Taking into advantage the enhanced scripting capabilities of Tonatiuh++, CSP fields can be now designed and simulated very fast via procedural design. Figure below provides examples of the capabilities of the program in terms of designing central receiver heliostat fields of different layouts. Characteristics related to heliostat dimensions, tracking mechanism, receiver dimensions, tower height, heliostat spacing etc can be easily set within the script.
+
+![image](https://user-images.githubusercontent.com/37624824/160422996-e6d987ec-377c-4c4e-af6f-f4ce8b7758e6.png)
