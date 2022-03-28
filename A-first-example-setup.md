@@ -34,3 +34,21 @@ Finally, for the receiver, insert another Node and attach a new Shape on it. Tra
 
 ![image](https://user-images.githubusercontent.com/37624824/160396816-45981468-899e-418e-adfb-02418d450b34.png)
 
+For the receiver's properties, use a Planar shape with a Box profile of size uSize 1 and vSize 1. Set the receiver as an Absorber as shown below.
+
+![image](https://user-images.githubusercontent.com/37624824/160396958-4f70b840-973c-425c-8c1e-e0b6c1f89f37.png)
+
+Now within the Graphics window you must have 3 components, the primary and secondary mirrors along with the absorber. Navigate to the World tab and set-up the sun parameters as shown below. Use Pillbox as the sun shape with thetaMax as 0, set azimuth to 0 and elevation to 90 with irradiance of 1000. For the location, terrain and air keep the default parameters.
+
+![image](https://user-images.githubusercontent.com/37624824/160396993-434eee66-bb1b-41e4-8894-fcf00512f604.png)
+
+Run the simulation by pressing the Run simulation button as shown below
+
+![image](https://user-images.githubusercontent.com/37624824/160397037-f0cda3f5-97d5-439f-a80d-b0957d216038.png)
+
+You can see that the rays coming from the sun are reflect from the primary mirror towards the secondary mirror, and from there, the rays are reflected back down and are highly concentrated on the receiver.  
+
+![image](https://user-images.githubusercontent.com/37624824/160397084-60450060-1592-46ff-88b0-0d86a1e9a8de.png)
+
+
+
