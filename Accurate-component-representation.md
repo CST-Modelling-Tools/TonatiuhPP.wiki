@@ -5,3 +5,8 @@ Accurate representation of the heliostat's tracking mechanism is essential for m
 
 The tracking system can be accurately represented in Tonatiuh++, as this gives the possibility of including all the parameters related to the actual mechanics. Figure 2 provides a close-up view of the Tonatiuh++ window where the user can set the exact geometrical characteristics of the tracking mechanism.
 
+![image](https://user-images.githubusercontent.com/37624824/160418584-1d9c7fba-a48e-4968-b7ca-df9551aac147.png)
+
+Figure 4 shows the detailed heliostat geometry on different tracking positions. The frame of the heliostat along with the exact tracking components is loaded as an .obj file within Tonatiuh and the mirror facet is then attached on the frame. This procedure is taken care full automatically for the entire field by scripting. Notice that the actual tracking mechanics are moving in accordance with the heliostat tracking movement.
+
+![image](https://user-images.githubusercontent.com/37624824/160418623-4860ae5d-95a7-4c58-95d7-73d961368c52.png)
