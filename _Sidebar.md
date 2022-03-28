@@ -47,7 +47,7 @@
     * [Transmission models comparison](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Transmission-models-comparison)
 
 **Relevant Papers**
-
+* [Paper list](https://github.com/CST-Modelling-Tools/TonatiuhPP/wiki/Paper-list)
 
 
 
