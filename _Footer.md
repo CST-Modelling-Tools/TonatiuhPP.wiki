@@ -1,1 +1,1 @@
-Tonatiuh++ ray-tracer Wiki
+Tonatiuh++ MCRT ray-tracer Wiki
